@@ -1,0 +1,108 @@
+
+# Privacy Policy for Flip State
+
+**Last updated:** 19/01/2026
+
+**Vishnu KS** ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how your personal information is collected, used, and disclosed by **Flip State** (the "Game").
+
+By using the Game, you agree to the collection and use of information in accordance with this policy.
+
+## 1. Information We Collect
+
+### 1.1. Data You Provide Directly
+
+We do **not** collect any personally identifiable information (PII) such as your name, email address, or phone number directly through the Game. You do not need to create an account to play Flip State.
+
+### 1.2. Automated Data Collection (Third Parties)
+
+While we do not store your data on our own servers, the Game uses third-party services that may collect information used to identify you. This includes:
+
+* **Device Information:** Device model, operating system version (iOS/Android), and unique device identifiers (Advertising ID).
+* **Usage Data:** Gameplay duration, crash reports, and interaction with advertisements.
+* **Location Data:** Approximate location derived from IP address (used primarily for ad serving).
+
+### 1.3. Local Storage
+
+We use local storage on your device (`AsyncStorage`) to save your game progress. This data is stored solely on your device and is not transmitted to us.
+
+* **Data stored:** High scores, settings preferences, and unlocked milestones.
+
+## 2. Third-Party Services
+
+We use the following third-party services to facilitate our Service, provide Service-related services, or assist us in analyzing how our Service is used.
+
+### 2.1. Advertising (Google AdMob)
+
+We use Google AdMob to display banner, interstitial, and rewarded video ads. This allows us to offer the Game for free.
+
+* Google AdMob may use cookies and unique device identifiers to serve ads based on your visit to this Game and other apps.
+* **Rewarded Ads:** If you choose to watch an ad for a "Second Chance" (revive), you explicitly consent to the data collection required to serve that video.
+* **Link to Privacy Policy:** [Google AdMob Privacy Policy](https://policies.google.com/technologies/ads)
+
+### 2.2. Infrastructure (Expo)
+
+We build our app using Expo. Expo may collect aggregated technical data to help us diagnose crashes and deliver over-the-air updates.
+
+* **Link to Privacy Policy:** [Expo Privacy Policy](https://expo.dev/privacy)
+
+## 3. How We Use Your Information
+
+We use the collected data for the following purposes:
+
+* **To provide the Game:** To ensure the core gameplay loop (flipping, slamming, scoring) functions correctly.
+* **To maintain the Game:** To monitor the usage of our Service and detect/prevent technical issues.
+* **To Monetize:** To display advertisements (Google AdMob) which support the development of the Game.
+* **To Improve:** To understand which features (e.g., AI Watch Mode, Ground Slam) are most popular.
+
+## 4. Children’s Privacy
+
+**Flip State** is not directed to children under the age of 13. We do not knowingly collect personal identifiable information from children under 13. In the case we discover that a child under 13 has provided us with personal information, we immediately delete this from our servers.
+
+If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to do necessary actions.
+
+## 5. GDPR (European Users) and CCPA (California Users)
+
+### 5.1. Your Rights
+
+Depending on your location, you may have rights regarding your data:
+
+* **The right to access:** You can request copies of your personal data.
+* **The right to deletion:** You can request that we delete your personal data.
+* **The right to opt-out:** You can opt out of personalized advertising.
+
+### 5.2. Managing Ads
+
+You can control personalized ads via your device settings:
+
+* **iOS:** Settings > Privacy > Tracking.
+* **Android:** Settings > Google > Ads > Opt out of Ads Personalization.
+
+## 6. Security
+
+We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.
+
+## 7. Changes to This Privacy Policy
+
+We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.
+
+## 8. Contact Us
+
+If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:
+
+* **Email:** vishnuks.mec@gmail.com
+
+---
+
+### Implementation Tips for Flip State
+
+Since you are using `expo` and `react-native-google-mobile-ads`, you need to ensure you handle the "User Messaging Platform" (UMP) for GDPR compliance.
+
+1. **Google AdMob Requirement:** Google now **requires** you to use their UMP SDK to ask European users for permission to show personalized ads. If you don't do this, your ads might not load in Europe.
+2. **App Store Connect:** When you submit this to Apple, under "App Privacy," you must declare:
+* **Data Used to Track You:** Identifiers (Device ID), Usage Data (Advertising Data).
+* **Data Linked to You:** Identifiers (Device ID).
+
+
+3. **Google Play Console:** You will need to paste the link to this policy (hosted on a website, GitHub Pages, or Google Doc) in the "App Content" section.
+
+**Would you like me to provide the code snippet for implementing the Google UMP (GDPR consent) modal in your `app/index.tsx` file?**
